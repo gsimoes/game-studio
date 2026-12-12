@@ -5,7 +5,7 @@ Neon Rain is a 2D neo-noir metroidvania vertical slice: about 8 rooms, a dash ab
 | # | Milestone | Playable result | Unity concepts | Status |
 |---|-----------|-----------------|----------------|--------|
 | 0 | Setup | Empty Universal 2D project in the studio repo | Unity Hub, project layout, `.meta` files, Git LFS | Done |
-| 1 | Grey-box room | A test ball falls and lands in a tiled room | Grid, Tilemaps, Tile Palette, TilemapCollider2D + CompositeCollider2D, layers, orthographic camera | In progress |
+| 1 | Grey-box room | A test ball falls and lands in a tiled room | Grid, Tilemaps, Tile Palette, TilemapCollider2D + CompositeCollider2D, layers, orthographic camera | Done |
 | 2 | Run and jump | A character runs and jumps around the room | Rigidbody2D, Update vs FixedUpdate, `Time.deltaTime`, Input Actions, Physics2D ground checks on the "Ground" layer | Not started |
 | 3 | Game feel | Jumping feels tight and the camera follows the player | Coyote time, jump buffer, variable jump height, ScriptableObject tuning, Cinemachine follow + confiner | Not started |
 | 4 | Rooms | Walk between connected rooms | Additive scene loading, triggers, a persistent game manager | Not started |
